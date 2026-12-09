@@ -1,0 +1,11 @@
+# 构建产物
+out/
+gen/
+*.apk
+*.idsig
+
+# 本地 / IDE
+.DS_Store
+.idea/
+*.iml
+local.properties
